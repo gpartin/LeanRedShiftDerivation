@@ -1,3 +1,9 @@
+## Compatibility branch
+
+Lean 4.36.0 and the matching Mathlib are pinned for this build. The original
+proof assumptions and the earlier release at [the source commit](https://github.com/gpartin/LeanRedShiftDerivation/tree/9f434af3ce2c3507bae2a510430e590436f931ea) remain independent. This toolchain port introduces no physical model changes.
+Run `python scripts/verify_release.py` for the project checks.
+
 # LeanRedShiftDerivation — REDSHIFTLW-001 Stages 1-12
 
 This public repository contains all twelve promoted Lean stages of the LFM
@@ -63,4 +69,3 @@ been derived. See `docs/CLAIMS.md` before citing the artifact.
 Project-authored content is available under [MIT](LICENSE) or
 [CC0-1.0](LICENSE-CC0), at the recipient's option. See
 [LICENSING.md](LICENSING.md) for scope and third-party terms.
-
