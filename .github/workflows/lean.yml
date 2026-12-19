@@ -19,3 +19,5 @@ jobs:
           build: false
       - name: Verify formal release
         run: python scripts/verify_release.py
+      - name: Build and audit all six bridge libraries
+        run: python Bridge/verify.py
