@@ -1,0 +1,30 @@
+name = "ClockBridge"
+defaultTargets = ["ClockBridge", "Axial405", "Train405", "Reading405", "Release405", "Arrival405"]
+packagesDir = "../.lake/packages"
+
+[[lean_lib]]
+name = "ClockBridge"
+
+[[lean_lib]]
+name = "Axial405"
+
+[[lean_lib]]
+name = "Train405"
+
+[[lean_lib]]
+name = "Reading405"
+
+[[lean_lib]]
+name = "Release405"
+
+[[lean_lib]]
+name = "Arrival405"
+
+[[require]]
+name = "C19Core"
+git = "https://github.com/gpartin/C19Core.git"
+rev = "256162ba4119650411258c4776638458ad21a481"
+
+[[require]]
+name = "RedshiftLWDerivation"
+path = ".."

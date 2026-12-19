@@ -44,3 +44,11 @@ be cited as independent dynamical predictions.
 
 Numerical evidence mentioned in stage prose is outside this repository and is
 not silently promoted into a Lean theorem.
+
+## Downstream clock comparison
+
+[ClockBridge](../Bridge/ClockBridge.lean) restricts the original full Lagrangian to the spatially uniform radial family with Ψ = 0. The first variation of the two adjacent actions per site in that family is zero exactly when the next radius satisfies the centered update using `redshiftLWClockForce`. This is a restricted variation. It does not prove arbitrary perturbations, a live optical source or an executable detector.
+
+The original branch has B = 1197, a squared density well and no direct χ spring. In the v40.5 C19Core comparison the well is sixth power and B = 1. The radial force derived from this well has zero derivative at the vacuum radius 19. The historical squared frequency is strictly positive. A spatially uniform field has no spring differences. Transferring the old small radial oscillator to v40.5 would therefore be invalid. The populated material beat requires its own argument.
+
+Run `python Bridge/verify.py` after the original checks. This downstream comparison leaves the original proof and dependencies unchanged.

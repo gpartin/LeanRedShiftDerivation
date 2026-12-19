@@ -4,6 +4,38 @@ Lean 4.36.0 and the matching Mathlib are pinned for this build. The original
 proof assumptions and the earlier release at [the source commit](https://github.com/gpartin/LeanRedShiftDerivation/tree/9f434af3ce2c3507bae2a510430e590436f931ea) remain independent. This toolchain port introduces no physical model changes.
 Run `python scripts/verify_release.py` for the project checks.
 
+## Free carrier and release on v40.5
+
+The [companion](Bridge/Axial405.lean) restricts the *fields*, retaining the full
+C19 action variation against all test directions. On the infinite lattice take
+chi = (r,0,0) and Psi = (0,p,z) depending only on the first coordinate.
+Each adjacent plane contributes weight six. The native step is 1/19.
+The following two preparations answer different questions.
+
+* [Train](Bridge/Train405.lean) and [reading](Bridge/Reading405.lean).
+  For nonzero signal amplitude of squared magnitude at most one, an exact
+  rotating solution has constant material and signal phase increments.
+  Their ratio agrees at every pair of endpoints. The signal is present
+  everywhere initially. Only the rate identity comes from historical Stage 8.
+* [Release](Bridge/Release405.lean) and [arrival](Bridge/Arrival405.lean).
+  Start from the running zero-signal background. On the central plane set
+  the two initial signal samples to -i and w. At each positive axial
+  displacement d the signal is zero through layer d. Its first possible
+  value is (12/361)^d w on layer d+1. The material reference still matches
+  the quiet solution there. This leading value tends to zero with distance.
+  With w = 1, compare principal signal phase advance divided by local
+  material phase advance. The emitter over layers 1 to 2 reads above 1/2.
+  The adjacent receiver over layers 2 to 3 reads strictly between 0 and 1/2.
+  Both readings come from the same freely evolving fields.
+
+The initial disturbance occupies an infinite plane. No forcing, replay or
+held emitter is involved. The early phase difference is a transient.
+Stationarity of a sustained emitted packet, compact source formation,
+Maxwell identification and gravitational interpretation remain open.
+
+Run `lake build` and `lake env lean -s131072 Audit.lean` inside `Bridge`
+to check this companion. The historical release checks above are separate.
+
 # LeanRedShiftDerivation — REDSHIFTLW-001 Stages 1-12
 
 This public repository contains all twelve promoted Lean stages of the LFM
