@@ -101,3 +101,5 @@ been derived. See `docs/CLAIMS.md` before citing the artifact.
 Project-authored content is available under [MIT](LICENSE) or
 [CC0-1.0](LICENSE-CC0), at the recipient's option. See
 [LICENSING.md](LICENSING.md) for scope and third-party terms.
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
