@@ -1,6 +1,6 @@
 ## Compatibility branch
 
-Lean 4.36.0 and the matching Mathlib are pinned for this build. The original
+Lean 4.37.0 and the matching Mathlib are pinned for this build. The original
 proof assumptions and the earlier release at [the source commit](https://github.com/gpartin/LeanRedShiftDerivation/tree/9f434af3ce2c3507bae2a510430e590436f931ea) remain independent. This toolchain port introduces no physical model changes.
 Run `python scripts/verify_release.py` for the project checks.
 
